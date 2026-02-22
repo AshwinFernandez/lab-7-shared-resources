@@ -1,0 +1,9 @@
+../Core/Src/main.c:75:6:systemClockOverride	1
+../Core/Src/main.c:109:5:main	1
+../Core/Src/main.c:194:6:SystemClock_Config	3
+../Core/Src/main.c:241:13:MX_LTDC_Init	4
+../Core/Src/main.c:323:13:MX_SPI5_Init	2
+../Core/Src/main.c:361:13:MX_TIM11_Init	2
+../Core/Src/main.c:392:13:MX_GPIO_Init	1
+../Core/Src/main.c:593:6:StartDefaultTask	1
+../Core/Src/main.c:609:6:Error_Handler	1
