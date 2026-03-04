@@ -1,6 +1,6 @@
 ################################################################################
 # Automatically-generated file. Do not edit!
-# Toolchain: GNU Tools for STM32 (11.3.rel1)
+# Toolchain: GNU Tools for STM32 (13.3.rel1)
 ################################################################################
 
 -include ../makefile.init
@@ -67,8 +67,8 @@ all: main-build
 main-build: Lastname_Firstname_RTOS_Lab7_Mutex.elf secondary-outputs
 
 # Tool invocations
-Lastname_Firstname_RTOS_Lab7_Mutex.elf Lastname_Firstname_RTOS_Lab7_Mutex.map: $(OBJS) $(USER_OBJS) C:\Users\Ryan\STM32CubeIDE\workspace_1.13.1\Lastname_Firstname_RTOS_Lab7_Mutex\STM32F429ZITX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "Lastname_Firstname_RTOS_Lab7_Mutex.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"C:\Users\Ryan\STM32CubeIDE\workspace_1.13.1\Lastname_Firstname_RTOS_Lab7_Mutex\STM32F429ZITX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Lastname_Firstname_RTOS_Lab7_Mutex.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Lastname_Firstname_RTOS_Lab7_Mutex.elf Lastname_Firstname_RTOS_Lab7_Mutex.map: $(OBJS) $(USER_OBJS) C:\Users\JMO\Documents\ECEN\ 3753\universityofcolorado-spring2026-ecen3753-011-lab-7-shared-resources-ECEN3753-Spr2026-Lab7\LastName_FirstName_RTOS_Lab7_Mutex\STM32F429ZITX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "Lastname_Firstname_RTOS_Lab7_Mutex.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"C:\Users\JMO\Documents\ECEN 3753\universityofcolorado-spring2026-ecen3753-011-lab-7-shared-resources-ECEN3753-Spr2026-Lab7\LastName_FirstName_RTOS_Lab7_Mutex\STM32F429ZITX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Lastname_Firstname_RTOS_Lab7_Mutex.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 
