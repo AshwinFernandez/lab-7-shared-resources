@@ -1,0 +1,16 @@
+../Core/Src/ApplicationCode.c:117:6:ApplicationInit	8	static
+../Core/Src/ApplicationCode.c:190:13:clear_rect	24	static
+../Core/Src/ApplicationCode.c:214:20:safe_pixel	16	static
+../Core/Src/ApplicationCode.c:229:13:draw_line_thick	40	static
+../Core/Src/ApplicationCode.c:274:13:draw_arrowhead	64	static
+../Core/Src/ApplicationCode.c:299:13:draw_direction_line	64	static
+../Core/Src/ApplicationCode.c:350:6:buttonHold_timer_callback	16	static
+../Core/Src/ApplicationCode.c:363:6:HAL_GPIO_EXTI_Callback	16	static
+../Core/Src/ApplicationCode.c:381:6:SpeedSetpoint_Task	24	static
+../Core/Src/ApplicationCode.c:445:6:VehicleDirection_Task	40	static
+../Core/Src/ApplicationCode.c:558:6:VehicleMonitor_Task	32	static
+../Core/Src/ApplicationCode.c:622:6:LEDOutput_Task	24	static
+../Core/Src/ApplicationCode.c:658:6:LCDDisplay_Task	64	static
+../Core/Src/ApplicationCode.c:745:6:configure_red_led	32	static
+../Core/Src/ApplicationCode.c:764:6:configure_green_led	32	static
+../Core/Src/ApplicationCode.c:784:6:configure_button	32	static
