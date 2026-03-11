@@ -847,7 +847,7 @@ Discarded input sections
  .debug_macro   0x00000000      0x146 ./Core/Src/main.o
  .debug_macro   0x00000000       0x64 ./Core/Src/main.o
  .debug_macro   0x00000000       0x22 ./Core/Src/main.o
- .debug_macro   0x00000000       0xeb ./Core/Src/main.o
+ .debug_macro   0x00000000       0xdc ./Core/Src/main.o
  .group         0x00000000        0xc ./Core/Src/stm32f4xx_hal_msp.o
  .group         0x00000000        0xc ./Core/Src/stm32f4xx_hal_msp.o
  .group         0x00000000        0xc ./Core/Src/stm32f4xx_hal_msp.o
@@ -1196,7 +1196,7 @@ Discarded input sections
  .debug_macro   0x00000000      0x146 ./Core/Src/stm32f4xx_it.o
  .debug_macro   0x00000000       0x64 ./Core/Src/stm32f4xx_it.o
  .debug_macro   0x00000000       0x22 ./Core/Src/stm32f4xx_it.o
- .debug_macro   0x00000000       0xeb ./Core/Src/stm32f4xx_it.o
+ .debug_macro   0x00000000       0xdc ./Core/Src/stm32f4xx_it.o
  .group         0x00000000        0xc ./Core/Src/syscalls.o
  .group         0x00000000        0xc ./Core/Src/syscalls.o
  .group         0x00000000        0xc ./Core/Src/syscalls.o
@@ -7905,7 +7905,7 @@ LOAD /Applications/STM32CubeIDE.app/Contents/Eclipse/plugins/com.st.stm32cube.id
  .debug_rnglists
                 0x000015e5       0x36 ./Middlewares/Third_Party/SystemView/Sample/FreeRTOS/SEGGER_SYSVIEW_FreeRTOS.o
 
-.debug_macro    0x00000000    0x296a4
+.debug_macro    0x00000000    0x29695
  .debug_macro   0x00000000      0x407 ./Core/Src/ApplicationCode.o
  .debug_macro   0x00000407      0xad8 ./Core/Src/ApplicationCode.o
  .debug_macro   0x00000edf      0x2a1 ./Core/Src/ApplicationCode.o
@@ -7988,65 +7988,65 @@ LOAD /Applications/STM32CubeIDE.app/Contents/Eclipse/plugins/com.st.stm32cube.id
  .debug_macro   0x00023800      0x146 ./Core/Src/ApplicationCode.o
  .debug_macro   0x00023946       0x64 ./Core/Src/ApplicationCode.o
  .debug_macro   0x000239aa       0x22 ./Core/Src/ApplicationCode.o
- .debug_macro   0x000239cc       0xeb ./Core/Src/ApplicationCode.o
- .debug_macro   0x00023ab7      0x19b ./Core/Src/ApplicationCode.o
- .debug_macro   0x00023c52      0x40c ./Core/Src/Gyro_Driver.o
- .debug_macro   0x0002405e       0x16 ./Core/Src/Gyro_Driver.o
- .debug_macro   0x00024074       0x10 ./Core/Src/Gyro_Driver.o
- .debug_macro   0x00024084       0x16 ./Core/Src/Gyro_Driver.o
- .debug_macro   0x0002409a       0x4c ./Core/Src/Gyro_Driver.o
- .debug_macro   0x000240e6       0x16 ./Core/Src/Gyro_Driver.o
- .debug_macro   0x000240fc       0x16 ./Core/Src/Gyro_Driver.o
- .debug_macro   0x00024112       0x16 ./Core/Src/Gyro_Driver.o
- .debug_macro   0x00024128       0x29 ./Core/Src/Gyro_Driver.o
- .debug_macro   0x00024151      0x3a8 ./Core/Src/LCD_Driver.o
- .debug_macro   0x000244f9       0x6d ./Core/Src/fonts.o
- .debug_macro   0x00024566      0x403 ./Core/Src/main.o
- .debug_macro   0x00024969      0x1f7 ./Core/Src/stm32f4xx_hal_msp.o
- .debug_macro   0x00024b60      0x1e8 ./Core/Src/stm32f4xx_hal_timebase_tim.o
- .debug_macro   0x00024d48      0x40d ./Core/Src/stm32f4xx_it.o
- .debug_macro   0x00025155      0x1e8 ./Core/Src/system_stm32f4xx.o
- .debug_macro   0x0002533d      0x248 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
- .debug_macro   0x00025585      0x1e8 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
- .debug_macro   0x0002576d      0x1ee ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.o
- .debug_macro   0x0002595b      0x1f0 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_ltdc.o
- .debug_macro   0x00025b4b      0x20c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
- .debug_macro   0x00025d57      0x1e8 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.o
- .debug_macro   0x00025f3f      0x1f7 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.o
- .debug_macro   0x00026136      0x1e9 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.o
- .debug_macro   0x0002631f      0x1e8 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.o
- .debug_macro   0x00026507      0x458 ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
- .debug_macro   0x0002695f       0x10 ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
- .debug_macro   0x0002696f       0x20 ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
- .debug_macro   0x0002698f       0x10 ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
- .debug_macro   0x0002699f       0xf5 ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
- .debug_macro   0x00026a94       0x91 ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
- .debug_macro   0x00026b25       0x8d ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
- .debug_macro   0x00026bb2       0x9a ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
- .debug_macro   0x00026c4c       0x22 ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
- .debug_macro   0x00026c6e      0x25b ./Middlewares/Third_Party/FreeRTOS/Source/event_groups.o
- .debug_macro   0x00026ec9      0x11c ./Middlewares/Third_Party/FreeRTOS/Source/event_groups.o
- .debug_macro   0x00026fe5       0x9b ./Middlewares/Third_Party/FreeRTOS/Source/event_groups.o
- .debug_macro   0x00027080      0x200 ./Middlewares/Third_Party/FreeRTOS/Source/list.o
- .debug_macro   0x00027280      0x28f ./Middlewares/Third_Party/FreeRTOS/Source/queue.o
- .debug_macro   0x0002750f       0x16 ./Middlewares/Third_Party/FreeRTOS/Source/queue.o
- .debug_macro   0x00027525       0x87 ./Middlewares/Third_Party/FreeRTOS/Source/queue.o
- .debug_macro   0x000275ac      0x2f8 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
- .debug_macro   0x000278a4       0x10 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
- .debug_macro   0x000278b4      0x255 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
- .debug_macro   0x00027b09       0x97 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
- .debug_macro   0x00027ba0      0x2ad ./Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.o
- .debug_macro   0x00027e4d      0x227 ./Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.o
- .debug_macro   0x00028074      0x1bd ./Middlewares/Third_Party/SystemView/SEGGER/SEGGER_RTT.o
- .debug_macro   0x00028231       0x34 ./Middlewares/Third_Party/SystemView/SEGGER/SEGGER_RTT.o
- .debug_macro   0x00028265      0x138 ./Middlewares/Third_Party/SystemView/SEGGER/SEGGER_RTT.o
- .debug_macro   0x0002839d      0x213 ./Middlewares/Third_Party/SystemView/SEGGER/SEGGER_SYSVIEW.o
- .debug_macro   0x000285b0      0x204 ./Middlewares/Third_Party/SystemView/SEGGER/SEGGER_SYSVIEW.o
- .debug_macro   0x000287b4      0x16e ./Middlewares/Third_Party/SystemView/SEGGER/SEGGER_SYSVIEW.o
- .debug_macro   0x00028922      0x37f ./Middlewares/Third_Party/SystemView/Sample/FreeRTOS/Config/SEGGER_SYSVIEW_Config_FreeRTOS.o
- .debug_macro   0x00028ca1      0x21f ./Middlewares/Third_Party/SystemView/Sample/FreeRTOS/Config/SEGGER_SYSVIEW_Config_FreeRTOS.o
- .debug_macro   0x00028ec0      0x5c9 ./Middlewares/Third_Party/SystemView/Sample/FreeRTOS/Config/SEGGER_SYSVIEW_Config_FreeRTOS.o
- .debug_macro   0x00029489      0x21b ./Middlewares/Third_Party/SystemView/Sample/FreeRTOS/SEGGER_SYSVIEW_FreeRTOS.o
+ .debug_macro   0x000239cc       0xdc ./Core/Src/ApplicationCode.o
+ .debug_macro   0x00023aa8      0x19b ./Core/Src/ApplicationCode.o
+ .debug_macro   0x00023c43      0x40c ./Core/Src/Gyro_Driver.o
+ .debug_macro   0x0002404f       0x16 ./Core/Src/Gyro_Driver.o
+ .debug_macro   0x00024065       0x10 ./Core/Src/Gyro_Driver.o
+ .debug_macro   0x00024075       0x16 ./Core/Src/Gyro_Driver.o
+ .debug_macro   0x0002408b       0x4c ./Core/Src/Gyro_Driver.o
+ .debug_macro   0x000240d7       0x16 ./Core/Src/Gyro_Driver.o
+ .debug_macro   0x000240ed       0x16 ./Core/Src/Gyro_Driver.o
+ .debug_macro   0x00024103       0x16 ./Core/Src/Gyro_Driver.o
+ .debug_macro   0x00024119       0x29 ./Core/Src/Gyro_Driver.o
+ .debug_macro   0x00024142      0x3a8 ./Core/Src/LCD_Driver.o
+ .debug_macro   0x000244ea       0x6d ./Core/Src/fonts.o
+ .debug_macro   0x00024557      0x403 ./Core/Src/main.o
+ .debug_macro   0x0002495a      0x1f7 ./Core/Src/stm32f4xx_hal_msp.o
+ .debug_macro   0x00024b51      0x1e8 ./Core/Src/stm32f4xx_hal_timebase_tim.o
+ .debug_macro   0x00024d39      0x40d ./Core/Src/stm32f4xx_it.o
+ .debug_macro   0x00025146      0x1e8 ./Core/Src/system_stm32f4xx.o
+ .debug_macro   0x0002532e      0x248 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
+ .debug_macro   0x00025576      0x1e8 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
+ .debug_macro   0x0002575e      0x1ee ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.o
+ .debug_macro   0x0002594c      0x1f0 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_ltdc.o
+ .debug_macro   0x00025b3c      0x20c ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
+ .debug_macro   0x00025d48      0x1e8 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.o
+ .debug_macro   0x00025f30      0x1f7 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.o
+ .debug_macro   0x00026127      0x1e9 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.o
+ .debug_macro   0x00026310      0x1e8 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.o
+ .debug_macro   0x000264f8      0x458 ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
+ .debug_macro   0x00026950       0x10 ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
+ .debug_macro   0x00026960       0x20 ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
+ .debug_macro   0x00026980       0x10 ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
+ .debug_macro   0x00026990       0xf5 ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
+ .debug_macro   0x00026a85       0x91 ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
+ .debug_macro   0x00026b16       0x8d ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
+ .debug_macro   0x00026ba3       0x9a ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
+ .debug_macro   0x00026c3d       0x22 ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
+ .debug_macro   0x00026c5f      0x25b ./Middlewares/Third_Party/FreeRTOS/Source/event_groups.o
+ .debug_macro   0x00026eba      0x11c ./Middlewares/Third_Party/FreeRTOS/Source/event_groups.o
+ .debug_macro   0x00026fd6       0x9b ./Middlewares/Third_Party/FreeRTOS/Source/event_groups.o
+ .debug_macro   0x00027071      0x200 ./Middlewares/Third_Party/FreeRTOS/Source/list.o
+ .debug_macro   0x00027271      0x28f ./Middlewares/Third_Party/FreeRTOS/Source/queue.o
+ .debug_macro   0x00027500       0x16 ./Middlewares/Third_Party/FreeRTOS/Source/queue.o
+ .debug_macro   0x00027516       0x87 ./Middlewares/Third_Party/FreeRTOS/Source/queue.o
+ .debug_macro   0x0002759d      0x2f8 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
+ .debug_macro   0x00027895       0x10 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
+ .debug_macro   0x000278a5      0x255 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
+ .debug_macro   0x00027afa       0x97 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
+ .debug_macro   0x00027b91      0x2ad ./Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.o
+ .debug_macro   0x00027e3e      0x227 ./Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.o
+ .debug_macro   0x00028065      0x1bd ./Middlewares/Third_Party/SystemView/SEGGER/SEGGER_RTT.o
+ .debug_macro   0x00028222       0x34 ./Middlewares/Third_Party/SystemView/SEGGER/SEGGER_RTT.o
+ .debug_macro   0x00028256      0x138 ./Middlewares/Third_Party/SystemView/SEGGER/SEGGER_RTT.o
+ .debug_macro   0x0002838e      0x213 ./Middlewares/Third_Party/SystemView/SEGGER/SEGGER_SYSVIEW.o
+ .debug_macro   0x000285a1      0x204 ./Middlewares/Third_Party/SystemView/SEGGER/SEGGER_SYSVIEW.o
+ .debug_macro   0x000287a5      0x16e ./Middlewares/Third_Party/SystemView/SEGGER/SEGGER_SYSVIEW.o
+ .debug_macro   0x00028913      0x37f ./Middlewares/Third_Party/SystemView/Sample/FreeRTOS/Config/SEGGER_SYSVIEW_Config_FreeRTOS.o
+ .debug_macro   0x00028c92      0x21f ./Middlewares/Third_Party/SystemView/Sample/FreeRTOS/Config/SEGGER_SYSVIEW_Config_FreeRTOS.o
+ .debug_macro   0x00028eb1      0x5c9 ./Middlewares/Third_Party/SystemView/Sample/FreeRTOS/Config/SEGGER_SYSVIEW_Config_FreeRTOS.o
+ .debug_macro   0x0002947a      0x21b ./Middlewares/Third_Party/SystemView/Sample/FreeRTOS/SEGGER_SYSVIEW_FreeRTOS.o
 
 .debug_line     0x00000000    0x1f681
  .debug_line    0x00000000     0x1206 ./Core/Src/ApplicationCode.o
@@ -8082,40 +8082,40 @@ LOAD /Applications/STM32CubeIDE.app/Contents/Eclipse/plugins/com.st.stm32cube.id
  .debug_line    0x0001e162      0xc43 ./Middlewares/Third_Party/SystemView/Sample/FreeRTOS/Config/SEGGER_SYSVIEW_Config_FreeRTOS.o
  .debug_line    0x0001eda5      0x8dc ./Middlewares/Third_Party/SystemView/Sample/FreeRTOS/SEGGER_SYSVIEW_FreeRTOS.o
 
-.debug_str      0x00000000    0xf2f49
- .debug_str     0x00000000    0xf2f49 ./Core/Src/ApplicationCode.o
-                              0xe290c (size before relaxing)
- .debug_str     0x000f2f49    0xe0389 ./Core/Src/Gyro_Driver.o
- .debug_str     0x000f2f49    0xe1062 ./Core/Src/LCD_Driver.o
- .debug_str     0x000f2f49     0x3e1d ./Core/Src/fonts.o
- .debug_str     0x000f2f49    0xe3020 ./Core/Src/main.o
- .debug_str     0x000f2f49    0xd5c11 ./Core/Src/stm32f4xx_hal_msp.o
- .debug_str     0x000f2f49    0xd479f ./Core/Src/stm32f4xx_hal_timebase_tim.o
- .debug_str     0x000f2f49    0xe22e6 ./Core/Src/stm32f4xx_it.o
- .debug_str     0x000f2f49    0xd3c44 ./Core/Src/system_stm32f4xx.o
- .debug_str     0x000f2f49       0xa0 ./Core/Startup/startup_stm32f429zitx.o
- .debug_str     0x000f2f49    0xd4867 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
- .debug_str     0x000f2f49    0xd4595 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
- .debug_str     0x000f2f49    0xd3dbf ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.o
- .debug_str     0x000f2f49    0xd42a8 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_ltdc.o
- .debug_str     0x000f2f49    0xd4078 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
- .debug_str     0x000f2f49    0xd3e3f ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.o
- .debug_str     0x000f2f49    0xd44ef ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.o
- .debug_str     0x000f2f49    0xd4fbb ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.o
- .debug_str     0x000f2f49    0xd47c7 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.o
- .debug_str     0x000f2f49    0xe2c44 ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
- .debug_str     0x000f2f49    0x1009c ./Middlewares/Third_Party/FreeRTOS/Source/event_groups.o
- .debug_str     0x000f2f49     0xec03 ./Middlewares/Third_Party/FreeRTOS/Source/list.o
- .debug_str     0x000f2f49    0x107c5 ./Middlewares/Third_Party/FreeRTOS/Source/queue.o
- .debug_str     0x000f2f49    0x11692 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
- .debug_str     0x000f2f49    0x10f94 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
- .debug_str     0x000f2f49     0xf941 ./Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.o
- .debug_str     0x000f2f49     0xf545 ./Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.o
- .debug_str     0x000f2f49     0x7d6b ./Middlewares/Third_Party/SystemView/SEGGER/SEGGER_RTT.o
- .debug_str     0x000f2f49       0xaf ./Middlewares/Third_Party/SystemView/SEGGER/SEGGER_RTT_ASM_ARMv7M.o
- .debug_str     0x000f2f49     0x9d66 ./Middlewares/Third_Party/SystemView/SEGGER/SEGGER_SYSVIEW.o
- .debug_str     0x000f2f49    0xe2445 ./Middlewares/Third_Party/SystemView/Sample/FreeRTOS/Config/SEGGER_SYSVIEW_Config_FreeRTOS.o
- .debug_str     0x000f2f49     0xf310 ./Middlewares/Third_Party/SystemView/Sample/FreeRTOS/SEGGER_SYSVIEW_FreeRTOS.o
+.debug_str      0x00000000    0xf2f16
+ .debug_str     0x00000000    0xf2f16 ./Core/Src/ApplicationCode.o
+                              0xe28d9 (size before relaxing)
+ .debug_str     0x000f2f16    0xe0389 ./Core/Src/Gyro_Driver.o
+ .debug_str     0x000f2f16    0xe1062 ./Core/Src/LCD_Driver.o
+ .debug_str     0x000f2f16     0x3e1d ./Core/Src/fonts.o
+ .debug_str     0x000f2f16    0xe2fed ./Core/Src/main.o
+ .debug_str     0x000f2f16    0xd5c11 ./Core/Src/stm32f4xx_hal_msp.o
+ .debug_str     0x000f2f16    0xd479f ./Core/Src/stm32f4xx_hal_timebase_tim.o
+ .debug_str     0x000f2f16    0xe22b3 ./Core/Src/stm32f4xx_it.o
+ .debug_str     0x000f2f16    0xd3c44 ./Core/Src/system_stm32f4xx.o
+ .debug_str     0x000f2f16       0xa0 ./Core/Startup/startup_stm32f429zitx.o
+ .debug_str     0x000f2f16    0xd4867 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.o
+ .debug_str     0x000f2f16    0xd4595 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.o
+ .debug_str     0x000f2f16    0xd3dbf ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.o
+ .debug_str     0x000f2f16    0xd42a8 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_ltdc.o
+ .debug_str     0x000f2f16    0xd4078 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.o
+ .debug_str     0x000f2f16    0xd3e3f ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.o
+ .debug_str     0x000f2f16    0xd44ef ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.o
+ .debug_str     0x000f2f16    0xd4fbb ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.o
+ .debug_str     0x000f2f16    0xd47c7 ./Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.o
+ .debug_str     0x000f2f16    0xe2c44 ./Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.o
+ .debug_str     0x000f2f16    0x1009c ./Middlewares/Third_Party/FreeRTOS/Source/event_groups.o
+ .debug_str     0x000f2f16     0xec03 ./Middlewares/Third_Party/FreeRTOS/Source/list.o
+ .debug_str     0x000f2f16    0x107c5 ./Middlewares/Third_Party/FreeRTOS/Source/queue.o
+ .debug_str     0x000f2f16    0x11692 ./Middlewares/Third_Party/FreeRTOS/Source/tasks.o
+ .debug_str     0x000f2f16    0x10f94 ./Middlewares/Third_Party/FreeRTOS/Source/timers.o
+ .debug_str     0x000f2f16     0xf941 ./Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.o
+ .debug_str     0x000f2f16     0xf545 ./Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.o
+ .debug_str     0x000f2f16     0x7d6b ./Middlewares/Third_Party/SystemView/SEGGER/SEGGER_RTT.o
+ .debug_str     0x000f2f16       0xaf ./Middlewares/Third_Party/SystemView/SEGGER/SEGGER_RTT_ASM_ARMv7M.o
+ .debug_str     0x000f2f16     0x9d66 ./Middlewares/Third_Party/SystemView/SEGGER/SEGGER_SYSVIEW.o
+ .debug_str     0x000f2f16    0xe2445 ./Middlewares/Third_Party/SystemView/Sample/FreeRTOS/Config/SEGGER_SYSVIEW_Config_FreeRTOS.o
+ .debug_str     0x000f2f16     0xf310 ./Middlewares/Third_Party/SystemView/Sample/FreeRTOS/SEGGER_SYSVIEW_FreeRTOS.o
 
 .comment        0x00000000       0x43
  .comment       0x00000000       0x43 ./Core/Src/ApplicationCode.o

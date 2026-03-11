@@ -1,12 +1,6 @@
 # TESTING.md
 ## Lab 7 – Vehicle Control System Functional Test Plan
 
-**Test Method:** Black-box (external inputs and observable outputs only)
-**Inputs:** Push button (PA0), gyro Y-axis board tilt
-**Outputs:** Green LED (PG13), Red LED (PG14), LCD display
-
----
-
 ## Section 1 – Button Press Combinations
 
 **Test 1.1 – Reset: verify initial state**
@@ -59,8 +53,6 @@
 ---
 
 ## Section 2 – Gyro Direction (All 5 States)
-
-*Start each test from board flat and still. Allow 1-2 seconds to settle between tests.*
 
 **Test 2.1 – Straight**
 - Hold board flat and motionless.
@@ -197,17 +189,9 @@
 **Test 4.3 – All 5 direction labels and arrows correct**
 - Perform Tests 2.1-2.5 and verify label and arrow for each state.
 - **Expected:**
-  - Flat -> "Straight", arrow 12 o'clock
-  - 10-30 degrees right -> "Slight R", arrow at 1:30
-  - >30 degrees right -> "Hard Right", arrow at 3 o'clock
-  - 10-30 degrees left -> "Slight L", arrow at 10:30
-  - >30 degrees left -> "Hard Left", arrow at 9 o'clock
-- **Actual:** Same as expected.
-
----
-
-**Test 4.4 – Speed and direction fields are independent**
-- Set speed to 50 mph, then tilt board. Verify speed field unchanged.
-- Press button while tilted. Verify direction field unchanged.
-- **Expected:** Each field updates independently with no cross-contamination.
+  - Flat -> "Straight", arrow pointing straight up
+  - 10-30 degrees right, -> "Slight R", arrow pointing +45 degrees
+  - 30 degrees right -> "Hard Right", arrow pointing +90 degrees
+  - 10-30 degrees left -> "Slight L", arrow pointing -45 degrees
+  - 30 degrees left -> "Hard Left", arrow pointing -90 degrees
 - **Actual:** Same as expected.

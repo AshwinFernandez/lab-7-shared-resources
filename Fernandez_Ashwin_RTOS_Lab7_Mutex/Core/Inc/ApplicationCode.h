@@ -119,15 +119,6 @@
    Board must rotate >10 degrees from neutral to to be a slight turn. */
 #define GYRO_SLIGHT_POS_DEG		10.0f
 
-/* @brief Maximum angular position the integrator is allowed to accumulate (degrees).
- */
-#define GYRO_MAX_ANGLE_DEG      90.0f
-
-/*@brief Decay rate applied to anglePos each sample when board is stationary (deg/sample).
- * Integrator goes back towards zero when no rotation is detected.
- */
-#define GYRO_DECAY_RATE_DEG     0.05f
-
 /* @brief Dead-band for returning to straight: position must drop below
    this threshold (degrees) before direction resets to straight.
    Provides hysteresis to prevent oscillation near the threshold. */
